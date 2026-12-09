@@ -1,0 +1,29 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: auto;
+  max-width: 1400px;
+}
+
+section {
+  border: 1px solid gray;
+  background-color: lightgray;
+  margin-top: 50px;
+  justify-content: center;  
+}
+
+h1 {
+  text-align: center;
+}
+
+p {
+  text-align: center;
+}
+
+button {
+  justify-content: center;
+  color: white;
+  background-color: black;
+}
