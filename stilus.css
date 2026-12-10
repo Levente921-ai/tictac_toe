@@ -4,21 +4,40 @@
 
 body {
   margin: auto;
-  max-width: 1400px;
+  max-width: 400px;
 }
 
 section {
   border: 1px solid gray;
   background-color: lightgray;
   margin-top: 50px;
-  justify-content: center;  
+  justify-content: center;
+  padding: 30px;
+  border-radius: 15px;
+}
+
+.egyutt {
+  border: 1px solid gray;
+  padding: 50px;
+  border-radius: 10px;
+  background-color: white;
+}
+
+.gomb {
+  text-align: center;
+}
+
+.nagy {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
 }
 
 h1 {
   text-align: center;
 }
 
-p {
+h4 {
   text-align: center;
 }
 
@@ -26,4 +45,7 @@ button {
   justify-content: center;
   color: white;
   background-color: black;
+  padding: 10px 80px 10px 80px;
+  margin-top: 10px;
+  border-radius: 10px;
 }
