@@ -23,6 +23,10 @@ section {
   background-color: white;
 }
 
+.nagy :hover {
+  background: purple;
+}
+
 .gomb {
   text-align: center;
 }

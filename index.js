@@ -1,5 +1,38 @@
-let jatekos = "x";
+let jatekos = "X";
 let lepes = 1;
 let lista = ["_", "_", "_", "_", "_", "_", "_", "_", "_"];
-const mezoelemek = document.getElementById("egyutt");
-const csoport = document.getElementsByClassName("Nagy");
+let vege = false;
+let mezok = document.getElementsByClassName("egyutt");
+let szoveg = document.getElementById("nagy");
+let gomb = document.getElementsByClassName("gomb");
+
+for (let i = 0; i < mezok.length; i++) {
+  mezok[i].addEventListener("click", kattintas);
+}
+function kattintas(event) {
+  let i = Number(event.target.id);
+  console.log(lista);
+  console.log(lista[i]);
+  if (lista[i] == "_") {
+    if (lepes % 2 == 1) {
+      event.target.textContent = "X";
+      lista[i] = "X";
+    } else {
+      event.target.textContent = "O";
+      lista[i] = "O";
+    }
+    lepes++;
+  }
+}
+gomb.addEventListener("click", ujJatek);
+
+function ujJatek() {
+  lepes = 1;
+  jatekos = "X";
+
+  for (let i = 0; i < mezok.length; i++) {
+    mezok[i].textContent = "";
+    lista[i] = "_";
+  }
+  szoveg.textContent = " Az X Játékos következik!";
+}
